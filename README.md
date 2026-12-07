@@ -18,7 +18,7 @@ This repository takes issues only. It holds no source code. The plugin is a paid
 
 You can also install it from the [Marketplace page](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.eleventy).
 
-Open a project that has a Eleventy site, then open the tool windows **Eleventy Navigator** (left), **Eleventy Workspace** (bottom), and **Eleventy Content** (right). A welcome balloon shows at the first start. Reopen it from **Help > Helper for Eleventy: Welcome**. The tour is in **Help > Helper for Eleventy: Tour**.
+Open a project that has an Eleventy site, then open the tool windows **Eleventy Navigator** (left), **Eleventy Workspace** (bottom), and **Eleventy Content** (right). A welcome balloon shows at the first start. Reopen it from **Help > Helper for Eleventy: Welcome**. The tour is in **Help > Helper for Eleventy: Tour**.
 
 ## What it does
 
